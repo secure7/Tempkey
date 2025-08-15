@@ -1,5 +1,12 @@
 [
   {
+    "id": "3566df709da7ff65",
+    "username": "hexenbiest",
+    "password": "hexenbiest",
+    "expiresAt": "2025-12-31",
+    "allowOffline": true
+  },  
+  {
     "id": "6d95fal7c7e40bea",
     "username": "dpmods",
     "password": "dpmods",
